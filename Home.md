@@ -1,0 +1,1 @@
+Welcome to the wiki of the Apple TV & HomePod Homey app!
