@@ -1,6 +1,6 @@
 # Diagnostics tool
 
-<img width="972" height="721" alt="Scherm­afbeelding 2026-02-23 om 14 30 23" src="https://github.com/user-attachments/assets/03d6da3d-2e78-4e10-a80b-bc2373d51356" />
+<img alt="Scherm­afbeelding 2026-02-23 om 14 30 23" src="https://github.com/user-attachments/assets/03d6da3d-2e78-4e10-a80b-bc2373d51356" />
 
 
 The underlying Apple Protocols library has a diagnostics tool for seeing which messages are being send to the device. As the Homey app uses the same library and sends the same messages, this tool can be helpful for finding issues.
@@ -26,7 +26,7 @@ Find the correct executable for your system over at https://bmcdn.nl/apple-proto
 - Run the diagnostics tool, on macOS this is `./ap-diagnostics-macos-arm64`.
 - Choose a test to run.
 
-<img width="972" height="721" alt="image" src="https://github.com/user-attachments/assets/c47255ce-6a1b-4739-b882-dcea3d302ad2" />
+<img alt="image" src="https://github.com/user-attachments/assets/c47255ce-6a1b-4739-b882-dcea3d302ad2" />
 
 ### Step 3
 
