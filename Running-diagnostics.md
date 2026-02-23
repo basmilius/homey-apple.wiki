@@ -8,7 +8,7 @@ The underlying Apple Protocols library has a diagnostics tool for seeing which m
 ## Requirements
 
 - A laptop / pc.
-- Some basic knowledge on how to work the the terminal.
+- Some basic knowledge on how to work with the terminal.
 
 ## Download
 
