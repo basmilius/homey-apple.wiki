@@ -12,7 +12,7 @@ The underlying Apple Protocols library has a diagnostics tool for seeing which m
 
 ## Download
 
-Find the correct executable for your system over at https://bmcdn.nl/apple-protocols-diagnostics/ and download it. The executables are not signed and your system may complain.
+Find the correct executable for your system over at https://bmcdn.nl/apple-protocols-diagnostics/v2026.3.0 and download it. The executables are not signed and your system may complain.
 
 ## Running
 
